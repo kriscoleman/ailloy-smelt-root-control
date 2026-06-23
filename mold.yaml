@@ -1,0 +1,7 @@
+apiVersion: v1
+kind: mold
+name: leaf
+version: 0.1.0
+description: "Control: leaf mold at repo ROOT (no subpath), released under a PLAIN tag v1.2.3 whose number differs from this internal version 0.1.0."
+author:
+  name: kriscoleman
